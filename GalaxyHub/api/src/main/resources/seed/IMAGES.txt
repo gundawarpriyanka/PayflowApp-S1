@@ -1,0 +1,27 @@
+# Product image paths used by seed/products.json (served by galaxyhub-web from public/products/)
+# Format: /products/<slug>-<colour-key>.svg   colour hex
+/products/galaxy-s26-ultra-titanium-black.svg  #2B2B2E
+/products/galaxy-s26-ultra-titanium-silverblue.svg  #A9B8C9
+/products/galaxy-s26-ultra-titanium-whitesilver.svg  #E4E4E2
+/products/galaxy-s26-ultra-titanium-jadegreen.svg  #8FA89A
+/products/galaxy-s26-plus-navy.svg  #1F2A44
+/products/galaxy-s26-plus-icyblue.svg  #BFD8E8
+/products/galaxy-s26-plus-silver-shadow.svg  #C9CACC
+/products/galaxy-s26-plus-mint.svg  #BDE3D1
+/products/galaxy-s26-onyx-black.svg  #2A2A2C
+/products/galaxy-s26-cobalt-violet.svg  #6B5B95
+/products/galaxy-s26-icyblue.svg  #BFD8E8
+/products/galaxy-s26-mint.svg  #BDE3D1
+/products/galaxy-s25-fe-navy.svg  #1E2B4A
+/products/galaxy-s25-fe-icyblue.svg  #BCD6EA
+/products/galaxy-s25-fe-jetblack.svg  #1B1B1D
+/products/galaxy-s25-fe-white.svg  #F2F2F0
+/products/galaxy-z-fold7-blue-shadow.svg  #3B4A6B
+/products/galaxy-z-fold7-silver-shadow.svg  #BFC1C4
+/products/galaxy-z-fold7-jetblack.svg  #1B1B1D
+/products/galaxy-z-flip7-blue-shadow.svg  #3B4A6B
+/products/galaxy-z-flip7-jetblack.svg  #1B1B1D
+/products/galaxy-z-flip7-coralred.svg  #E0614F
+/products/galaxy-z-flip7-mint.svg  #BDE3D1
+/products/galaxy-z-flip7-fe-black.svg  #222224
+/products/galaxy-z-flip7-fe-white.svg  #F0F0EE

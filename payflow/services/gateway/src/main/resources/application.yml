@@ -1,0 +1,47 @@
+# PayFlow gateway (port 8100). Secrets come from the single repo-root .env (never commit values).
+spring:
+  application:
+    name: gateway
+  config:
+    import: "optional:file:../../.env[.properties],optional:file:../.env[.properties],optional:file:.env[.properties]"
+  jackson:
+    property-naming-strategy: SNAKE_CASE
+  mvc:
+    formcontent:
+      filter:
+        enabled: false   # the proxy forwards raw body bytes; never parse forms here
+
+server:
+  port: ${GATEWAY_PORT:8100}
+  address: ${SERVER_ADDRESS:127.0.0.1}
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,prometheus
+  endpoint:
+    health:
+      show-details: never
+
+payflow:
+  internal-token-filter:
+    enabled: false   # the gateway ADDS the internal token; it does not check it
+
+gateway:
+  internal-token: ${PAYFLOW_INTERNAL_TOKEN:}
+  jwt-secret: ${PAYFLOW_JWT_SECRET:}
+  services:
+    merchant: ${MERCHANT_SERVICE_URL:http://localhost:8101}
+    payment: ${PAYMENT_SERVICE_URL:http://localhost:8102}
+    ledger: ${LEDGER_SERVICE_URL:http://localhost:8103}
+    analytics: ${ANALYTICS_SERVICE_URL:http://localhost:8104}
+    fraud: ${FRAUD_SERVICE_URL:http://localhost:8105}
+  cors-allowed-origins: ${GATEWAY_CORS_ORIGINS:http://localhost:3100}
+  rate-limit-per-minute: ${GATEWAY_RATE_LIMIT_PER_MINUTE:300}
+  auth-rate-limit-per-minute: ${GATEWAY_AUTH_RATE_LIMIT_PER_MINUTE:30}
+  api-key-cache-ttl: 30s
+  connect-timeout: 2s
+  read-timeout: 15s
+  max-body-bytes: 1048576
+

@@ -1,0 +1,100 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: ui-monospace, "Cascadia Code", "SFMono-Regular", Menlo, Consolas, monospace;
+
+  --color-brand-50: #f3f2ff;
+  --color-brand-100: #e9e7ff;
+  --color-brand-200: #d4d1ff;
+  --color-brand-300: #b3adff;
+  --color-brand-400: #8b82ff;
+  --color-brand-500: #635bff;
+  --color-brand-600: #5249e6;
+  --color-brand-700: #443bc4;
+  --color-brand-800: #37309c;
+  --color-brand-900: #2b2677;
+
+  --color-ink: #0a2540;
+  --color-canvas: #f6f8fb;
+
+  --shadow-card: 0 1px 2px rgba(10, 37, 64, 0.04), 0 1px 1px rgba(10, 37, 64, 0.03);
+  --shadow-pop: 0 12px 32px -8px rgba(10, 37, 64, 0.18), 0 4px 8px -4px rgba(10, 37, 64, 0.08);
+
+  --animate-fade-in: fade-in 160ms ease-out;
+  --animate-pop-in: pop-in 180ms cubic-bezier(0.2, 0.9, 0.3, 1.2);
+  --animate-slide-in: slide-in 220ms cubic-bezier(0.2, 0.8, 0.2, 1);
+
+  @keyframes fade-in {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+  @keyframes pop-in {
+    from { opacity: 0; transform: scale(0.96) translateY(4px); }
+    to { opacity: 1; transform: none; }
+  }
+  @keyframes slide-in {
+    from { opacity: 0; transform: translateY(8px); }
+    to { opacity: 1; transform: none; }
+  }
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  font-family: var(--font-sans);
+  color: var(--color-slate-700);
+  background: #ffffff;
+  font-feature-settings: "cv11", "ss01";
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-brand-500);
+  outline-offset: 2px;
+}
+
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Success check on the hosted checkout */
+.check-circle {
+  stroke-dasharray: 166;
+  stroke-dashoffset: 166;
+  animation: check-stroke 0.6s cubic-bezier(0.65, 0, 0.45, 1) forwards;
+}
+.check-mark {
+  stroke-dasharray: 48;
+  stroke-dashoffset: 48;
+  animation: check-stroke 0.35s cubic-bezier(0.65, 0, 0.45, 1) 0.5s forwards;
+}
+.check-badge {
+  animation: check-scale 0.35s ease-in-out 0.8s both;
+}
+@keyframes check-stroke {
+  to { stroke-dashoffset: 0; }
+}
+@keyframes check-scale {
+  0%, 100% { transform: none; }
+  50% { transform: scale(1.06); }
+}
+
+/* Redirect countdown bar */
+.countdown-bar {
+  transform-origin: left;
+  animation: countdown linear forwards;
+}
+@keyframes countdown {
+  from { transform: scaleX(1); }
+  to { transform: scaleX(0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 1ms !important;
+    animation-delay: 0ms !important;
+    transition-duration: 1ms !important;
+  }
+}

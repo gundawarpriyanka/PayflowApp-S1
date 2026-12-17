@@ -1,0 +1,58 @@
+# merchant-service (port 8101). Secrets come from the single repo-root .env (never commit values).
+spring:
+  application:
+    name: merchant-service
+  config:
+    import: "optional:file:../../.env[.properties],optional:file:../.env[.properties],optional:file:.env[.properties]"
+  datasource:
+    url: ${DATABASE_URL:jdbc:postgresql://${PAYFLOW_DB_HOST:localhost}:${PAYFLOW_DB_PORT:5432}/${PAYFLOW_DB_NAME:payflow}}
+    username: ${DB_USERNAME:pf_merchant}
+    password: ${DB_PASSWORD:pf_merchant_dev}
+    hikari:
+      maximum-pool-size: 10
+  flyway:
+    schemas: merchant
+    default-schema: merchant
+    create-schemas: false
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: validate
+    properties:
+      hibernate:
+        default_schema: merchant
+  jackson:
+    property-naming-strategy: SNAKE_CASE
+
+server:
+  port: ${MERCHANT_SERVICE_PORT:8101}
+  address: ${SERVER_ADDRESS:127.0.0.1}
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,prometheus
+  endpoint:
+    health:
+      show-details: never
+
+springdoc:
+  api-docs:
+    enabled: true
+    path: /v3/api-docs
+  swagger-ui:
+    enabled: true
+    path: /swagger-ui.html
+
+payflow:
+  jwt-secret: ${PAYFLOW_JWT_SECRET:}
+  jwt-ttl: 8h
+  api-key-pepper: ${PAYFLOW_API_KEY_PEPPER:}
+  data-key: ${PAYFLOW_DATA_KEY:}
+  dev-mode: ${PAYFLOW_DEV_MODE:true}
+  web-base-url: ${PAYFLOW_WEB_BASE_URL:http://localhost:3100}
+  cookie-secure: ${PAYFLOW_COOKIE_SECURE:false}
+  bcrypt-strength: ${PAYFLOW_BCRYPT_STRENGTH:12}
+  admin-bootstrap-email: ${ADMIN_BOOTSTRAP_EMAIL:admin@payflow.local}
+  admin-bootstrap-password: ${ADMIN_BOOTSTRAP_PASSWORD:Admin@12345}

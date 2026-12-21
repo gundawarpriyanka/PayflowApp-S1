@@ -1,0 +1,735 @@
+{
+  "_comment": "Illustrative demo catalogue. Prices are integer PAISE (INR x 100). Upserted by sku at startup (GALAXYHUB_SEED=true); stock is NOT overwritten for existing rows.",
+  "products": [
+    {
+      "slug": "galaxy-s26-ultra",
+      "name": "Galaxy S26 Ultra",
+      "series": "Galaxy S",
+      "tagline": "The ultimate Galaxy, with a built-in pen and a 200 MP pro camera.",
+      "description": "A titanium flagship with a 6.9-inch QHD+ display, a 200 MP wide camera with 5x optical zoom, an integrated pen and all-day battery life. Illustrative product data for the GalaxyHub demo store.",
+      "highlights": [
+        "6.9\" QHD+ 120 Hz display",
+        "200 MP main camera, 5x optical zoom",
+        "Built-in pen",
+        "5000 mAh battery, 45 W charging",
+        "Titanium frame"
+      ],
+      "sortOrder": 10,
+      "active": true,
+      "variants": [
+        {
+          "sku": "S26U-256GB-TITANIUMBLACK",
+          "colour": "Titanium Black",
+          "colourHex": "#2B2B2E",
+          "storage": "256GB",
+          "price": 12999900,
+          "stock": 47,
+          "image": "/products/galaxy-s26-ultra-titanium-black.svg",
+          "active": true
+        },
+        {
+          "sku": "S26U-512GB-TITANIUMBLACK",
+          "colour": "Titanium Black",
+          "colourHex": "#2B2B2E",
+          "storage": "512GB",
+          "price": 13999900,
+          "stock": 15,
+          "image": "/products/galaxy-s26-ultra-titanium-black.svg",
+          "active": true
+        },
+        {
+          "sku": "S26U-1TB-TITANIUMBLACK",
+          "colour": "Titanium Black",
+          "colourHex": "#2B2B2E",
+          "storage": "1TB",
+          "price": 15999900,
+          "stock": 19,
+          "image": "/products/galaxy-s26-ultra-titanium-black.svg",
+          "active": true
+        },
+        {
+          "sku": "S26U-256GB-TITANIUMSILVERBLUE",
+          "colour": "Titanium Silverblue",
+          "colourHex": "#A9B8C9",
+          "storage": "256GB",
+          "price": 12999900,
+          "stock": 43,
+          "image": "/products/galaxy-s26-ultra-titanium-silverblue.svg",
+          "active": true
+        },
+        {
+          "sku": "S26U-512GB-TITANIUMSILVERBLUE",
+          "colour": "Titanium Silverblue",
+          "colourHex": "#A9B8C9",
+          "storage": "512GB",
+          "price": 13999900,
+          "stock": 19,
+          "image": "/products/galaxy-s26-ultra-titanium-silverblue.svg",
+          "active": true
+        },
+        {
+          "sku": "S26U-1TB-TITANIUMSILVERBLUE",
+          "colour": "Titanium Silverblue",
+          "colourHex": "#A9B8C9",
+          "storage": "1TB",
+          "price": 15999900,
+          "stock": 5,
+          "image": "/products/galaxy-s26-ultra-titanium-silverblue.svg",
+          "active": true
+        },
+        {
+          "sku": "S26U-256GB-TITANIUMWHITESILVER",
+          "colour": "Titanium Whitesilver",
+          "colourHex": "#E4E4E2",
+          "storage": "256GB",
+          "price": 12999900,
+          "stock": 9,
+          "image": "/products/galaxy-s26-ultra-titanium-whitesilver.svg",
+          "active": true
+        },
+        {
+          "sku": "S26U-512GB-TITANIUMWHITESILVER",
+          "colour": "Titanium Whitesilver",
+          "colourHex": "#E4E4E2",
+          "storage": "512GB",
+          "price": 13999900,
+          "stock": 39,
+          "image": "/products/galaxy-s26-ultra-titanium-whitesilver.svg",
+          "active": true
+        },
+        {
+          "sku": "S26U-1TB-TITANIUMWHITESILVER",
+          "colour": "Titanium Whitesilver",
+          "colourHex": "#E4E4E2",
+          "storage": "1TB",
+          "price": 15999900,
+          "stock": 21,
+          "image": "/products/galaxy-s26-ultra-titanium-whitesilver.svg",
+          "active": true
+        },
+        {
+          "sku": "S26U-256GB-TITANIUMJADEGREEN",
+          "colour": "Titanium Jadegreen",
+          "colourHex": "#8FA89A",
+          "storage": "256GB",
+          "price": 12999900,
+          "stock": 23,
+          "image": "/products/galaxy-s26-ultra-titanium-jadegreen.svg",
+          "active": true
+        },
+        {
+          "sku": "S26U-512GB-TITANIUMJADEGREEN",
+          "colour": "Titanium Jadegreen",
+          "colourHex": "#8FA89A",
+          "storage": "512GB",
+          "price": 13999900,
+          "stock": 11,
+          "image": "/products/galaxy-s26-ultra-titanium-jadegreen.svg",
+          "active": true
+        },
+        {
+          "sku": "S26U-1TB-TITANIUMJADEGREEN",
+          "colour": "Titanium Jadegreen",
+          "colourHex": "#8FA89A",
+          "storage": "1TB",
+          "price": 15999900,
+          "stock": 25,
+          "image": "/products/galaxy-s26-ultra-titanium-jadegreen.svg",
+          "active": true
+        }
+      ]
+    },
+    {
+      "slug": "galaxy-s26-plus",
+      "name": "Galaxy S26+",
+      "series": "Galaxy S",
+      "tagline": "Big screen, big battery, pro-grade cameras.",
+      "description": "A 6.7-inch QHD+ display, a versatile triple camera and fast charging in a slim aluminium design. Illustrative product data for the GalaxyHub demo store.",
+      "highlights": [
+        "6.7\" QHD+ 120 Hz display",
+        "50 MP triple camera",
+        "4900 mAh battery, 45 W charging",
+        "Armour aluminium frame"
+      ],
+      "sortOrder": 20,
+      "active": true,
+      "variants": [
+        {
+          "sku": "S26P-256GB-NAVY",
+          "colour": "Navy",
+          "colourHex": "#1F2A44",
+          "storage": "256GB",
+          "price": 9999900,
+          "stock": 31,
+          "image": "/products/galaxy-s26-plus-navy.svg",
+          "active": true
+        },
+        {
+          "sku": "S26P-512GB-NAVY",
+          "colour": "Navy",
+          "colourHex": "#1F2A44",
+          "storage": "512GB",
+          "price": 10999900,
+          "stock": 31,
+          "image": "/products/galaxy-s26-plus-navy.svg",
+          "active": true
+        },
+        {
+          "sku": "S26P-256GB-ICYBLUE",
+          "colour": "Icyblue",
+          "colourHex": "#BFD8E8",
+          "storage": "256GB",
+          "price": 9999900,
+          "stock": 31,
+          "image": "/products/galaxy-s26-plus-icyblue.svg",
+          "active": true
+        },
+        {
+          "sku": "S26P-512GB-ICYBLUE",
+          "colour": "Icyblue",
+          "colourHex": "#BFD8E8",
+          "storage": "512GB",
+          "price": 10999900,
+          "stock": 37,
+          "image": "/products/galaxy-s26-plus-icyblue.svg",
+          "active": true
+        },
+        {
+          "sku": "S26P-256GB-SILVERSHADOW",
+          "colour": "Silver Shadow",
+          "colourHex": "#C9CACC",
+          "storage": "256GB",
+          "price": 9999900,
+          "stock": 11,
+          "image": "/products/galaxy-s26-plus-silver-shadow.svg",
+          "active": true
+        },
+        {
+          "sku": "S26P-512GB-SILVERSHADOW",
+          "colour": "Silver Shadow",
+          "colourHex": "#C9CACC",
+          "storage": "512GB",
+          "price": 10999900,
+          "stock": 27,
+          "image": "/products/galaxy-s26-plus-silver-shadow.svg",
+          "active": true
+        },
+        {
+          "sku": "S26P-256GB-MINT",
+          "colour": "Mint",
+          "colourHex": "#BDE3D1",
+          "storage": "256GB",
+          "price": 9999900,
+          "stock": 37,
+          "image": "/products/galaxy-s26-plus-mint.svg",
+          "active": true
+        },
+        {
+          "sku": "S26P-512GB-MINT",
+          "colour": "Mint",
+          "colourHex": "#BDE3D1",
+          "storage": "512GB",
+          "price": 10999900,
+          "stock": 23,
+          "image": "/products/galaxy-s26-plus-mint.svg",
+          "active": true
+        }
+      ]
+    },
+    {
+      "slug": "galaxy-s26",
+      "name": "Galaxy S26",
+      "series": "Galaxy S",
+      "tagline": "Flagship power that fits in one hand.",
+      "description": "A compact 6.2-inch flagship with a bright 120 Hz display, a 50 MP triple camera and on-device AI features. Illustrative product data for the GalaxyHub demo store.",
+      "highlights": [
+        "6.2\" FHD+ 120 Hz display",
+        "50 MP triple camera",
+        "4000 mAh battery",
+        "Compact, lightweight design"
+      ],
+      "sortOrder": 30,
+      "active": true,
+      "variants": [
+        {
+          "sku": "S26-128GB-ONYXBLACK",
+          "colour": "Onyx Black",
+          "colourHex": "#2A2A2C",
+          "storage": "128GB",
+          "price": 7999900,
+          "stock": 27,
+          "image": "/products/galaxy-s26-onyx-black.svg",
+          "active": true
+        },
+        {
+          "sku": "S26-256GB-ONYXBLACK",
+          "colour": "Onyx Black",
+          "colourHex": "#2A2A2C",
+          "storage": "256GB",
+          "price": 8599900,
+          "stock": 41,
+          "image": "/products/galaxy-s26-onyx-black.svg",
+          "active": true
+        },
+        {
+          "sku": "S26-512GB-ONYXBLACK",
+          "colour": "Onyx Black",
+          "colourHex": "#2A2A2C",
+          "storage": "512GB",
+          "price": 9599900,
+          "stock": 13,
+          "image": "/products/galaxy-s26-onyx-black.svg",
+          "active": true
+        },
+        {
+          "sku": "S26-128GB-COBALTVIOLET",
+          "colour": "Cobalt Violet",
+          "colourHex": "#6B5B95",
+          "storage": "128GB",
+          "price": 7999900,
+          "stock": 31,
+          "image": "/products/galaxy-s26-cobalt-violet.svg",
+          "active": true
+        },
+        {
+          "sku": "S26-256GB-COBALTVIOLET",
+          "colour": "Cobalt Violet",
+          "colourHex": "#6B5B95",
+          "storage": "256GB",
+          "price": 8599900,
+          "stock": 29,
+          "image": "/products/galaxy-s26-cobalt-violet.svg",
+          "active": true
+        },
+        {
+          "sku": "S26-512GB-COBALTVIOLET",
+          "colour": "Cobalt Violet",
+          "colourHex": "#6B5B95",
+          "storage": "512GB",
+          "price": 9599900,
+          "stock": 7,
+          "image": "/products/galaxy-s26-cobalt-violet.svg",
+          "active": true
+        },
+        {
+          "sku": "S26-128GB-ICYBLUE",
+          "colour": "Icyblue",
+          "colourHex": "#BFD8E8",
+          "storage": "128GB",
+          "price": 7999900,
+          "stock": 37,
+          "image": "/products/galaxy-s26-icyblue.svg",
+          "active": true
+        },
+        {
+          "sku": "S26-256GB-ICYBLUE",
+          "colour": "Icyblue",
+          "colourHex": "#BFD8E8",
+          "storage": "256GB",
+          "price": 8599900,
+          "stock": 21,
+          "image": "/products/galaxy-s26-icyblue.svg",
+          "active": true
+        },
+        {
+          "sku": "S26-512GB-ICYBLUE",
+          "colour": "Icyblue",
+          "colourHex": "#BFD8E8",
+          "storage": "512GB",
+          "price": 9599900,
+          "stock": 25,
+          "image": "/products/galaxy-s26-icyblue.svg",
+          "active": true
+        },
+        {
+          "sku": "S26-128GB-MINT",
+          "colour": "Mint",
+          "colourHex": "#BDE3D1",
+          "storage": "128GB",
+          "price": 7999900,
+          "stock": 7,
+          "image": "/products/galaxy-s26-mint.svg",
+          "active": true
+        },
+        {
+          "sku": "S26-256GB-MINT",
+          "colour": "Mint",
+          "colourHex": "#BDE3D1",
+          "storage": "256GB",
+          "price": 8599900,
+          "stock": 39,
+          "image": "/products/galaxy-s26-mint.svg",
+          "active": true
+        },
+        {
+          "sku": "S26-512GB-MINT",
+          "colour": "Mint",
+          "colourHex": "#BDE3D1",
+          "storage": "512GB",
+          "price": 9599900,
+          "stock": 23,
+          "image": "/products/galaxy-s26-mint.svg",
+          "active": true
+        }
+      ]
+    },
+    {
+      "slug": "galaxy-s25-fe",
+      "name": "Galaxy S25 FE",
+      "series": "Galaxy S",
+      "tagline": "The fan favourite, with flagship features at a friendlier price.",
+      "description": "A 6.7-inch 120 Hz display, a 50 MP camera with 3x telephoto and a 4900 mAh battery. Illustrative product data for the GalaxyHub demo store.",
+      "highlights": [
+        "6.7\" FHD+ 120 Hz display",
+        "50 MP camera with 3x telephoto",
+        "4900 mAh battery",
+        "IP68 water and dust resistance"
+      ],
+      "sortOrder": 40,
+      "active": true,
+      "variants": [
+        {
+          "sku": "S25FE-128GB-NAVY",
+          "colour": "Navy",
+          "colourHex": "#1E2B4A",
+          "storage": "128GB",
+          "price": 5999900,
+          "stock": 13,
+          "image": "/products/galaxy-s25-fe-navy.svg",
+          "active": true
+        },
+        {
+          "sku": "S25FE-256GB-NAVY",
+          "colour": "Navy",
+          "colourHex": "#1E2B4A",
+          "storage": "256GB",
+          "price": 6499900,
+          "stock": 23,
+          "image": "/products/galaxy-s25-fe-navy.svg",
+          "active": true
+        },
+        {
+          "sku": "S25FE-128GB-ICYBLUE",
+          "colour": "Icyblue",
+          "colourHex": "#BCD6EA",
+          "storage": "128GB",
+          "price": 5999900,
+          "stock": 27,
+          "image": "/products/galaxy-s25-fe-icyblue.svg",
+          "active": true
+        },
+        {
+          "sku": "S25FE-256GB-ICYBLUE",
+          "colour": "Icyblue",
+          "colourHex": "#BCD6EA",
+          "storage": "256GB",
+          "price": 6499900,
+          "stock": 13,
+          "image": "/products/galaxy-s25-fe-icyblue.svg",
+          "active": true
+        },
+        {
+          "sku": "S25FE-128GB-JETBLACK",
+          "colour": "Jetblack",
+          "colourHex": "#1B1B1D",
+          "storage": "128GB",
+          "price": 5999900,
+          "stock": 17,
+          "image": "/products/galaxy-s25-fe-jetblack.svg",
+          "active": true
+        },
+        {
+          "sku": "S25FE-256GB-JETBLACK",
+          "colour": "Jetblack",
+          "colourHex": "#1B1B1D",
+          "storage": "256GB",
+          "price": 6499900,
+          "stock": 41,
+          "image": "/products/galaxy-s25-fe-jetblack.svg",
+          "active": true
+        },
+        {
+          "sku": "S25FE-128GB-WHITE",
+          "colour": "White",
+          "colourHex": "#F2F2F0",
+          "storage": "128GB",
+          "price": 5999900,
+          "stock": 43,
+          "image": "/products/galaxy-s25-fe-white.svg",
+          "active": true
+        },
+        {
+          "sku": "S25FE-256GB-WHITE",
+          "colour": "White",
+          "colourHex": "#F2F2F0",
+          "storage": "256GB",
+          "price": 6499900,
+          "stock": 11,
+          "image": "/products/galaxy-s25-fe-white.svg",
+          "active": true
+        }
+      ]
+    },
+    {
+      "slug": "galaxy-z-fold7",
+      "name": "Galaxy Z Fold7",
+      "series": "Galaxy Z",
+      "tagline": "Unfold a tablet-sized screen from your pocket.",
+      "description": "Our thinnest, lightest Fold yet: an 8-inch inner display, a 6.5-inch cover screen and a 200 MP camera. Illustrative product data for the GalaxyHub demo store.",
+      "highlights": [
+        "8.0\" inner display, 6.5\" cover display",
+        "200 MP main camera",
+        "Thin, light hinge design",
+        "Multitasking with three apps at once"
+      ],
+      "sortOrder": 50,
+      "active": true,
+      "variants": [
+        {
+          "sku": "ZFOLD7-256GB-BLUESHADOW",
+          "colour": "Blue Shadow",
+          "colourHex": "#3B4A6B",
+          "storage": "256GB",
+          "price": 17499900,
+          "stock": 19,
+          "image": "/products/galaxy-z-fold7-blue-shadow.svg",
+          "active": true
+        },
+        {
+          "sku": "ZFOLD7-512GB-BLUESHADOW",
+          "colour": "Blue Shadow",
+          "colourHex": "#3B4A6B",
+          "storage": "512GB",
+          "price": 18699900,
+          "stock": 11,
+          "image": "/products/galaxy-z-fold7-blue-shadow.svg",
+          "active": true
+        },
+        {
+          "sku": "ZFOLD7-1TB-BLUESHADOW",
+          "colour": "Blue Shadow",
+          "colourHex": "#3B4A6B",
+          "storage": "1TB",
+          "price": 21099900,
+          "stock": 23,
+          "image": "/products/galaxy-z-fold7-blue-shadow.svg",
+          "active": true
+        },
+        {
+          "sku": "ZFOLD7-256GB-SILVERSHADOW",
+          "colour": "Silver Shadow",
+          "colourHex": "#BFC1C4",
+          "storage": "256GB",
+          "price": 17499900,
+          "stock": 21,
+          "image": "/products/galaxy-z-fold7-silver-shadow.svg",
+          "active": true
+        },
+        {
+          "sku": "ZFOLD7-512GB-SILVERSHADOW",
+          "colour": "Silver Shadow",
+          "colourHex": "#BFC1C4",
+          "storage": "512GB",
+          "price": 18699900,
+          "stock": 13,
+          "image": "/products/galaxy-z-fold7-silver-shadow.svg",
+          "active": true
+        },
+        {
+          "sku": "ZFOLD7-1TB-SILVERSHADOW",
+          "colour": "Silver Shadow",
+          "colourHex": "#BFC1C4",
+          "storage": "1TB",
+          "price": 21099900,
+          "stock": 0,
+          "image": "/products/galaxy-z-fold7-silver-shadow.svg",
+          "active": true
+        },
+        {
+          "sku": "ZFOLD7-256GB-JETBLACK",
+          "colour": "Jetblack",
+          "colourHex": "#1B1B1D",
+          "storage": "256GB",
+          "price": 17499900,
+          "stock": 45,
+          "image": "/products/galaxy-z-fold7-jetblack.svg",
+          "active": true
+        },
+        {
+          "sku": "ZFOLD7-512GB-JETBLACK",
+          "colour": "Jetblack",
+          "colourHex": "#1B1B1D",
+          "storage": "512GB",
+          "price": 18699900,
+          "stock": 45,
+          "image": "/products/galaxy-z-fold7-jetblack.svg",
+          "active": true
+        },
+        {
+          "sku": "ZFOLD7-1TB-JETBLACK",
+          "colour": "Jetblack",
+          "colourHex": "#1B1B1D",
+          "storage": "1TB",
+          "price": 21099900,
+          "stock": 49,
+          "image": "/products/galaxy-z-fold7-jetblack.svg",
+          "active": true
+        }
+      ]
+    },
+    {
+      "slug": "galaxy-z-flip7",
+      "name": "Galaxy Z Flip7",
+      "series": "Galaxy Z",
+      "tagline": "Flip it open for a full screen, close it for a FlexWindow.",
+      "description": "A pocket-sized foldable with an edge-to-edge 4.1-inch FlexWindow cover screen and a 50 MP camera for hands-free selfies. Illustrative product data for the GalaxyHub demo store.",
+      "highlights": [
+        "6.9\" inner display, 4.1\" FlexWindow",
+        "50 MP camera",
+        "4300 mAh battery",
+        "Flex mode hands-free shooting"
+      ],
+      "sortOrder": 60,
+      "active": true,
+      "variants": [
+        {
+          "sku": "ZFLIP7-256GB-BLUESHADOW",
+          "colour": "Blue Shadow",
+          "colourHex": "#3B4A6B",
+          "storage": "256GB",
+          "price": 10999900,
+          "stock": 11,
+          "image": "/products/galaxy-z-flip7-blue-shadow.svg",
+          "active": true
+        },
+        {
+          "sku": "ZFLIP7-512GB-BLUESHADOW",
+          "colour": "Blue Shadow",
+          "colourHex": "#3B4A6B",
+          "storage": "512GB",
+          "price": 12199900,
+          "stock": 19,
+          "image": "/products/galaxy-z-flip7-blue-shadow.svg",
+          "active": true
+        },
+        {
+          "sku": "ZFLIP7-256GB-JETBLACK",
+          "colour": "Jetblack",
+          "colourHex": "#1B1B1D",
+          "storage": "256GB",
+          "price": 10999900,
+          "stock": 47,
+          "image": "/products/galaxy-z-flip7-jetblack.svg",
+          "active": true
+        },
+        {
+          "sku": "ZFLIP7-512GB-JETBLACK",
+          "colour": "Jetblack",
+          "colourHex": "#1B1B1D",
+          "storage": "512GB",
+          "price": 12199900,
+          "stock": 19,
+          "image": "/products/galaxy-z-flip7-jetblack.svg",
+          "active": true
+        },
+        {
+          "sku": "ZFLIP7-256GB-CORALRED",
+          "colour": "Coralred",
+          "colourHex": "#E0614F",
+          "storage": "256GB",
+          "price": 10999900,
+          "stock": 13,
+          "image": "/products/galaxy-z-flip7-coralred.svg",
+          "active": true
+        },
+        {
+          "sku": "ZFLIP7-512GB-CORALRED",
+          "colour": "Coralred",
+          "colourHex": "#E0614F",
+          "storage": "512GB",
+          "price": 12199900,
+          "stock": 5,
+          "image": "/products/galaxy-z-flip7-coralred.svg",
+          "active": true
+        },
+        {
+          "sku": "ZFLIP7-256GB-MINT",
+          "colour": "Mint",
+          "colourHex": "#BDE3D1",
+          "storage": "256GB",
+          "price": 10999900,
+          "stock": 37,
+          "image": "/products/galaxy-z-flip7-mint.svg",
+          "active": true
+        },
+        {
+          "sku": "ZFLIP7-512GB-MINT",
+          "colour": "Mint",
+          "colourHex": "#BDE3D1",
+          "storage": "512GB",
+          "price": 12199900,
+          "stock": 7,
+          "image": "/products/galaxy-z-flip7-mint.svg",
+          "active": true
+        }
+      ]
+    },
+    {
+      "slug": "galaxy-z-flip7-fe",
+      "name": "Galaxy Z Flip7 FE",
+      "series": "Galaxy Z",
+      "tagline": "The foldable that flips the price.",
+      "description": "The Flip experience at a more accessible price, with a 3.4-inch cover screen and a 50 MP camera. Illustrative product data for the GalaxyHub demo store.",
+      "highlights": [
+        "6.7\" inner display, 3.4\" cover display",
+        "50 MP camera",
+        "4000 mAh battery",
+        "Compact flip design"
+      ],
+      "sortOrder": 70,
+      "active": true,
+      "variants": [
+        {
+          "sku": "ZFLIP7FE-128GB-BLACK",
+          "colour": "Black",
+          "colourHex": "#222224",
+          "storage": "128GB",
+          "price": 8999900,
+          "stock": 37,
+          "image": "/products/galaxy-z-flip7-fe-black.svg",
+          "active": true
+        },
+        {
+          "sku": "ZFLIP7FE-256GB-BLACK",
+          "colour": "Black",
+          "colourHex": "#222224",
+          "storage": "256GB",
+          "price": 9599900,
+          "stock": 19,
+          "image": "/products/galaxy-z-flip7-fe-black.svg",
+          "active": true
+        },
+        {
+          "sku": "ZFLIP7FE-128GB-WHITE",
+          "colour": "White",
+          "colourHex": "#F0F0EE",
+          "storage": "128GB",
+          "price": 8999900,
+          "stock": 23,
+          "image": "/products/galaxy-z-flip7-fe-white.svg",
+          "active": true
+        },
+        {
+          "sku": "ZFLIP7FE-256GB-WHITE",
+          "colour": "White",
+          "colourHex": "#F0F0EE",
+          "storage": "256GB",
+          "price": 9599900,
+          "stock": 31,
+          "image": "/products/galaxy-z-flip7-fe-white.svg",
+          "active": true
+        }
+      ]
+    }
+  ]
+}

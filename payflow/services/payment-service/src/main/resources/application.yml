@@ -1,0 +1,66 @@
+server:
+  port: ${PAYMENT_SERVICE_PORT:8102}
+  address: 127.0.0.1
+
+spring:
+  application:
+    name: payment-service
+  # ONE env file per repo, at the repo root (works from module dir, services dir or repo root)
+  config:
+    import: optional:file:../../.env[.properties],optional:file:../.env[.properties],optional:file:.env[.properties]
+  datasource:
+    url: ${DATABASE_URL:jdbc:postgresql://${PAYFLOW_DB_HOST:localhost}:${PAYFLOW_DB_PORT:5432}/${PAYFLOW_DB_NAME:payflow}}
+    username: ${DB_USERNAME:pf_payment}
+    password: ${DB_PASSWORD:pf_payment_dev}
+    hikari:
+      maximum-pool-size: 10
+  flyway:
+    schemas: payment
+    default-schema: payment
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: validate
+    properties:
+      hibernate:
+        default_schema: payment
+  jackson:
+    property-naming-strategy: SNAKE_CASE
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,prometheus
+  endpoint:
+    health:
+      probes:
+        enabled: true
+
+logging:
+  pattern:
+    level: "%5p [%X{requestId:-}]"
+
+payflow:
+  checkout-base-url: ${PAYFLOW_CHECKOUT_BASE_URL:http://localhost:3100}
+  payment-expiry-minutes: ${PAYMENT_EXPIRY_MINUTES:15}
+  pending-resolve-seconds: ${PENDING_RESOLVE_SECONDS:30}
+  # Downstream services (called directly, never via the gateway)
+  fraud-service-url: ${FRAUD_SERVICE_URL:http://localhost:8105}
+  merchant-service-url: ${MERCHANT_SERVICE_URL:http://localhost:8101}
+  ledger-service-url: ${LEDGER_SERVICE_URL:http://localhost:8103}
+  analytics-service-url: ${ANALYTICS_SERVICE_URL:http://localhost:8104}
+  # fraud-service read timeout (fail-safe REVIEW when exceeded); payflow.fraud-timeout-ms overrides (tests)
+  fraud-timeout-seconds: ${FRAUD_TIMEOUT_SECONDS:10}
+  merchant-cache-seconds: 60
+  scheduling:
+    enabled: ${PAYMENT_SCHEDULING_ENABLED:true}
+  jobs:
+    expiry-interval-ms: 30000
+    reconciler-interval-ms: 10000
+    stuck-processing-minutes: 5
+  outbox:
+    relay-interval-ms: 1000
+    batch-size: 20
+    max-attempts: 10
+    delivery-timeout-ms: 5000

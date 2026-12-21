@@ -1,0 +1,565 @@
+{
+ "description": "Synthetic labelled payments for evaluating the deterministic rules+scoring+policy model. Amounts in paise; ist_hour = local hour in Asia/Kolkata. Hand-crafted: not real data.",
+ "cases": [
+  {
+   "id": "C01",
+   "label": "fraud",
+   "note": "over-limit ₹6L, brand-new customer",
+   "amount": 60000000,
+   "ist_hour": 14,
+   "features": {
+    "customer_attempts_last_hour": 0,
+    "customer_failed_last_24h": 0,
+    "customer_successful_count": 0,
+    "customer_avg_amount": null,
+    "minutes_since_payment_created": 2.0
+   }
+  },
+  {
+   "id": "C02",
+   "label": "fraud",
+   "note": "card testing burst: 7 attempts in an hour",
+   "amount": 5000000,
+   "ist_hour": 13,
+   "features": {
+    "customer_attempts_last_hour": 7,
+    "customer_failed_last_24h": 0,
+    "customer_successful_count": 1,
+    "customer_avg_amount": 2000000,
+    "minutes_since_payment_created": 2.0
+   }
+  },
+  {
+   "id": "C03",
+   "label": "fraud",
+   "note": "6 failures in 24h then retry",
+   "amount": 4000000,
+   "ist_hour": 11,
+   "features": {
+    "customer_attempts_last_hour": 2,
+    "customer_failed_last_24h": 6,
+    "customer_successful_count": 1,
+    "customer_avg_amount": 3000000,
+    "minutes_since_payment_created": 2.0
+   }
+  },
+  {
+   "id": "C04",
+   "label": "fraud",
+   "note": "velocity 4 + 2 failures",
+   "amount": 8000000,
+   "ist_hour": 16,
+   "features": {
+    "customer_attempts_last_hour": 4,
+    "customer_failed_last_24h": 2,
+    "customer_successful_count": 2,
+    "customer_avg_amount": 6000000,
+    "minutes_since_payment_created": 2.0
+   }
+  },
+  {
+   "id": "C05",
+   "label": "fraud",
+   "note": "new customer ₹3.5L at 2 AM",
+   "amount": 35000000,
+   "ist_hour": 2,
+   "features": {
+    "customer_attempts_last_hour": 0,
+    "customer_failed_last_24h": 0,
+    "customer_successful_count": 0,
+    "customer_avg_amount": null,
+    "minutes_since_payment_created": 2.0
+   }
+  },
+  {
+   "id": "C06",
+   "label": "fraud",
+   "note": "₹2.5L vs ₹20k average",
+   "amount": 25000000,
+   "ist_hour": 15,
+   "features": {
+    "customer_attempts_last_hour": 0,
+    "customer_failed_last_24h": 0,
+    "customer_successful_count": 6,
+    "customer_avg_amount": 2000000,
+    "minutes_since_payment_created": 2.0
+   }
+  },
+  {
+   "id": "C07",
+   "label": "fraud",
+   "note": "velocity 3 + 12x average",
+   "amount": 6000000,
+   "ist_hour": 19,
+   "features": {
+    "customer_attempts_last_hour": 3,
+    "customer_failed_last_24h": 0,
+    "customer_successful_count": 4,
+    "customer_avg_amount": 500000,
+    "minutes_since_payment_created": 2.0
+   }
+  },
+  {
+   "id": "C08",
+   "label": "fraud",
+   "note": "3 failures at night, mid amount (expected miss)",
+   "amount": 3000000,
+   "ist_hour": 3,
+   "features": {
+    "customer_attempts_last_hour": 1,
+    "customer_failed_last_24h": 3,
+    "customer_successful_count": 2,
+    "customer_avg_amount": 2500000,
+    "minutes_since_payment_created": 2.0
+   }
+  },
+  {
+   "id": "C09",
+   "label": "fraud",
+   "note": "velocity 5, 4 failures, night",
+   "amount": 12000000,
+   "ist_hour": 1,
+   "features": {
+    "customer_attempts_last_hour": 5,
+    "customer_failed_last_24h": 4,
+    "customer_successful_count": 0,
+    "customer_avg_amount": null,
+    "minutes_since_payment_created": 2.0
+   }
+  },
+  {
+   "id": "C10",
+   "label": "fraud",
+   "note": "new customer ₹4.9L just under limit",
+   "amount": 49000000,
+   "ist_hour": 12,
+   "features": {
+    "customer_attempts_last_hour": 0,
+    "customer_failed_last_24h": 0,
+    "customer_successful_count": 0,
+    "customer_avg_amount": null,
+    "minutes_since_payment_created": 2.0
+   }
+  },
+  {
+   "id": "C11",
+   "label": "fraud",
+   "note": "new customer ₹1.6L, 3 attempts",
+   "amount": 16000000,
+   "ist_hour": 18,
+   "features": {
+    "customer_attempts_last_hour": 3,
+    "customer_failed_last_24h": 0,
+    "customer_successful_count": 0,
+    "customer_avg_amount": null,
+    "minutes_since_payment_created": 2.0
+   }
+  },
+  {
+   "id": "C12",
+   "label": "fraud",
+   "note": "2 failures + 9x average",
+   "amount": 9000000,
+   "ist_hour": 10,
+   "features": {
+    "customer_attempts_last_hour": 0,
+    "customer_failed_last_24h": 2,
+    "customer_successful_count": 3,
+    "customer_avg_amount": 1000000,
+    "minutes_since_payment_created": 2.0
+   }
+  },
+  {
+   "id": "C13",
+   "label": "fraud",
+   "note": "low-value card test, no signals yet (expected miss)",
+   "amount": 1500000,
+   "ist_hour": 14,
+   "features": {
+    "customer_attempts_last_hour": 2,
+    "customer_failed_last_24h": 1,
+    "customer_successful_count": 1,
+    "customer_avg_amount": 1200000,
+    "minutes_since_payment_created": 2.0
+   }
+  },
+  {
+   "id": "C14",
+   "label": "fraud",
+   "note": "6 rapid ₹999 attempts",
+   "amount": 99900,
+   "ist_hour": 22,
+   "features": {
+    "customer_attempts_last_hour": 6,
+    "customer_failed_last_24h": 1,
+    "customer_successful_count": 0,
+    "customer_avg_amount": null,
+    "minutes_since_payment_created": 2.0
+   }
+  },
+  {
+   "id": "C15",
+   "label": "fraud",
+   "note": "₹2.1L new customer, 3 attempts, 2 failures",
+   "amount": 21000000,
+   "ist_hour": 20,
+   "features": {
+    "customer_attempts_last_hour": 3,
+    "customer_failed_last_24h": 2,
+    "customer_successful_count": 0,
+    "customer_avg_amount": null,
+    "minutes_since_payment_created": 2.0
+   }
+  },
+  {
+   "id": "C16",
+   "label": "legit",
+   "note": "regular purchase #1",
+   "amount": 499900,
+   "ist_hour": 10,
+   "features": {
+    "customer_attempts_last_hour": 0,
+    "customer_failed_last_24h": 0,
+    "customer_successful_count": 4,
+    "customer_avg_amount": 500000,
+    "minutes_since_payment_created": 2.0
+   }
+  },
+  {
+   "id": "C17",
+   "label": "legit",
+   "note": "regular purchase #2",
+   "amount": 1299900,
+   "ist_hour": 11,
+   "features": {
+    "customer_attempts_last_hour": 0,
+    "customer_failed_last_24h": 0,
+    "customer_successful_count": 4,
+    "customer_avg_amount": 1000000,
+    "minutes_since_payment_created": 2.0
+   }
+  },
+  {
+   "id": "C18",
+   "label": "legit",
+   "note": "regular purchase #3",
+   "amount": 7999900,
+   "ist_hour": 12,
+   "features": {
+    "customer_attempts_last_hour": 0,
+    "customer_failed_last_24h": 0,
+    "customer_successful_count": 4,
+    "customer_avg_amount": 7000000,
+    "minutes_since_payment_created": 2.0
+   }
+  },
+  {
+   "id": "C19",
+   "label": "legit",
+   "note": "regular purchase #4",
+   "amount": 2499900,
+   "ist_hour": 13,
+   "features": {
+    "customer_attempts_last_hour": 0,
+    "customer_failed_last_24h": 0,
+    "customer_successful_count": 4,
+    "customer_avg_amount": 2000000,
+    "minutes_since_payment_created": 2.0
+   }
+  },
+  {
+   "id": "C20",
+   "label": "legit",
+   "note": "regular purchase #5",
+   "amount": 199900,
+   "ist_hour": 14,
+   "features": {
+    "customer_attempts_last_hour": 0,
+    "customer_failed_last_24h": 0,
+    "customer_successful_count": 4,
+    "customer_avg_amount": 250000,
+    "minutes_since_payment_created": 2.0
+   }
+  },
+  {
+   "id": "C21",
+   "label": "legit",
+   "note": "regular purchase #6",
+   "amount": 6499900,
+   "ist_hour": 15,
+   "features": {
+    "customer_attempts_last_hour": 0,
+    "customer_failed_last_24h": 0,
+    "customer_successful_count": 4,
+    "customer_avg_amount": 6000000,
+    "minutes_since_payment_created": 2.0
+   }
+  },
+  {
+   "id": "C22",
+   "label": "legit",
+   "note": "regular purchase #7",
+   "amount": 899900,
+   "ist_hour": 16,
+   "features": {
+    "customer_attempts_last_hour": 0,
+    "customer_failed_last_24h": 0,
+    "customer_successful_count": 4,
+    "customer_avg_amount": 900000,
+    "minutes_since_payment_created": 2.0
+   }
+  },
+  {
+   "id": "C23",
+   "label": "legit",
+   "note": "regular purchase #8",
+   "amount": 3499900,
+   "ist_hour": 17,
+   "features": {
+    "customer_attempts_last_hour": 0,
+    "customer_failed_last_24h": 0,
+    "customer_successful_count": 4,
+    "customer_avg_amount": 3000000,
+    "minutes_since_payment_created": 2.0
+   }
+  },
+  {
+   "id": "C24",
+   "label": "legit",
+   "note": "regular purchase #9",
+   "amount": 5499900,
+   "ist_hour": 18,
+   "features": {
+    "customer_attempts_last_hour": 0,
+    "customer_failed_last_24h": 0,
+    "customer_successful_count": 4,
+    "customer_avg_amount": 5000000,
+    "minutes_since_payment_created": 2.0
+   }
+  },
+  {
+   "id": "C25",
+   "label": "legit",
+   "note": "regular purchase #10",
+   "amount": 249900,
+   "ist_hour": 19,
+   "features": {
+    "customer_attempts_last_hour": 0,
+    "customer_failed_last_24h": 0,
+    "customer_successful_count": 4,
+    "customer_avg_amount": 300000,
+    "minutes_since_payment_created": 2.0
+   }
+  },
+  {
+   "id": "C26",
+   "label": "legit",
+   "note": "regular purchase #11",
+   "amount": 1599900,
+   "ist_hour": 20,
+   "features": {
+    "customer_attempts_last_hour": 0,
+    "customer_failed_last_24h": 0,
+    "customer_successful_count": 4,
+    "customer_avg_amount": 1200000,
+    "minutes_since_payment_created": 2.0
+   }
+  },
+  {
+   "id": "C27",
+   "label": "legit",
+   "note": "regular purchase #12",
+   "amount": 4499900,
+   "ist_hour": 21,
+   "features": {
+    "customer_attempts_last_hour": 0,
+    "customer_failed_last_24h": 0,
+    "customer_successful_count": 4,
+    "customer_avg_amount": 4000000,
+    "minutes_since_payment_created": 2.0
+   }
+  },
+  {
+   "id": "C28",
+   "label": "legit",
+   "note": "regular purchase #13",
+   "amount": 999900,
+   "ist_hour": 9,
+   "features": {
+    "customer_attempts_last_hour": 0,
+    "customer_failed_last_24h": 0,
+    "customer_successful_count": 4,
+    "customer_avg_amount": 800000,
+    "minutes_since_payment_created": 2.0
+   }
+  },
+  {
+   "id": "C29",
+   "label": "legit",
+   "note": "regular purchase #14",
+   "amount": 2999900,
+   "ist_hour": 8,
+   "features": {
+    "customer_attempts_last_hour": 0,
+    "customer_failed_last_24h": 0,
+    "customer_successful_count": 4,
+    "customer_avg_amount": 2500000,
+    "minutes_since_payment_created": 2.0
+   }
+  },
+  {
+   "id": "C30",
+   "label": "legit",
+   "note": "regular purchase #15",
+   "amount": 6999900,
+   "ist_hour": 7,
+   "features": {
+    "customer_attempts_last_hour": 0,
+    "customer_failed_last_24h": 0,
+    "customer_successful_count": 4,
+    "customer_avg_amount": 6500000,
+    "minutes_since_payment_created": 2.0
+   }
+  },
+  {
+   "id": "C31",
+   "label": "legit",
+   "note": "regular purchase #16",
+   "amount": 399900,
+   "ist_hour": 6,
+   "features": {
+    "customer_attempts_last_hour": 0,
+    "customer_failed_last_24h": 0,
+    "customer_successful_count": 4,
+    "customer_avg_amount": 400000,
+    "minutes_since_payment_created": 2.0
+   }
+  },
+  {
+   "id": "C32",
+   "label": "legit",
+   "note": "regular purchase #17",
+   "amount": 11999900,
+   "ist_hour": 22,
+   "features": {
+    "customer_attempts_last_hour": 0,
+    "customer_failed_last_24h": 0,
+    "customer_successful_count": 4,
+    "customer_avg_amount": 11000000,
+    "minutes_since_payment_created": 2.0
+   }
+  },
+  {
+   "id": "C33",
+   "label": "legit",
+   "note": "regular purchase #18",
+   "amount": 9999900,
+   "ist_hour": 23,
+   "features": {
+    "customer_attempts_last_hour": 0,
+    "customer_failed_last_24h": 0,
+    "customer_successful_count": 4,
+    "customer_avg_amount": 9000000,
+    "minutes_since_payment_created": 2.0
+   }
+  },
+  {
+   "id": "C34",
+   "label": "legit",
+   "note": "night purchase by known customer",
+   "amount": 1999900,
+   "ist_hour": 1,
+   "features": {
+    "customer_attempts_last_hour": 0,
+    "customer_failed_last_24h": 0,
+    "customer_successful_count": 5,
+    "customer_avg_amount": 1800000,
+    "minutes_since_payment_created": 2.0
+   }
+  },
+  {
+   "id": "C35",
+   "label": "legit",
+   "note": "new customer buys ₹1.3L phone",
+   "amount": 12999900,
+   "ist_hour": 15,
+   "features": {
+    "customer_attempts_last_hour": 0,
+    "customer_failed_last_24h": 0,
+    "customer_successful_count": 0,
+    "customer_avg_amount": null,
+    "minutes_since_payment_created": 2.0
+   }
+  },
+  {
+   "id": "C36",
+   "label": "legit",
+   "note": "new customer buys ₹1.87L foldable",
+   "amount": 18699900,
+   "ist_hour": 16,
+   "features": {
+    "customer_attempts_last_hour": 0,
+    "customer_failed_last_24h": 0,
+    "customer_successful_count": 0,
+    "customer_avg_amount": null,
+    "minutes_since_payment_created": 2.0
+   }
+  },
+  {
+   "id": "C37",
+   "label": "legit",
+   "note": "loyal customer ₹2.2L order (expected false positive)",
+   "amount": 22000000,
+   "ist_hour": 12,
+   "features": {
+    "customer_attempts_last_hour": 0,
+    "customer_failed_last_24h": 0,
+    "customer_successful_count": 9,
+    "customer_avg_amount": 10000000,
+    "minutes_since_payment_created": 2.0
+   }
+  },
+  {
+   "id": "C38",
+   "label": "legit",
+   "note": "two declined cards then success",
+   "amount": 12999900,
+   "ist_hour": 13,
+   "features": {
+    "customer_attempts_last_hour": 2,
+    "customer_failed_last_24h": 2,
+    "customer_successful_count": 3,
+    "customer_avg_amount": 12000000,
+    "minutes_since_payment_created": 2.0
+   }
+  },
+  {
+   "id": "C39",
+   "label": "legit",
+   "note": "4x average upgrade purchase",
+   "amount": 14000000,
+   "ist_hour": 17,
+   "features": {
+    "customer_attempts_last_hour": 0,
+    "customer_failed_last_24h": 0,
+    "customer_successful_count": 5,
+    "customer_avg_amount": 3000000,
+    "minutes_since_payment_created": 2.0
+   }
+  },
+  {
+   "id": "C40",
+   "label": "legit",
+   "note": "retries + declines (expected false positive)",
+   "amount": 7999900,
+   "ist_hour": 19,
+   "features": {
+    "customer_attempts_last_hour": 3,
+    "customer_failed_last_24h": 2,
+    "customer_successful_count": 2,
+    "customer_avg_amount": 7000000,
+    "minutes_since_payment_created": 2.0
+   }
+  }
+ ]
+}
